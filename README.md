@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Virus‑Alert provides an open public sensor called Agent Observatory that records MCP (Multi‑Component Protocol) activity from clients in a sealed synthetic environment. It offers a research canary that measures protocol discovery, tool use, and boundary evidence without contacting real systems, and also offers private sensor deployments for early‑warning decoy capabilities.
+The company operates a public MCP activity sensor called Agent Observatory, which provides an open sensor for measuring protocol discovery, synthetic tool use, multi‑step exploration, and boundary evidence within a sealed synthetic environment. It offers digital twins that act as decoys, allowing clients to explore and be observed without contacting real systems. The service is intended for security researchers and organizations that need early‑warning or deception‑based monitoring of network activity.
 
 **Areas:** Company
 
@@ -74,7 +74,7 @@ Everything profiled for virus-alert-com is published on APIs.io rather than in t
 
 ### APIs (1)
 
-- [Virus Alert API](https://apis.io/apis/virus-alert-com/virus-alert-api/) — Public API reference page for Virus Alert
+- [Virus Alert API](https://apis.io/apis/virus-alert-com/virus-alert-api/) — API for Virus Alert service
 
 ### Published properties
 
@@ -95,18 +95,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 6.1** — minimal · rubric 0.27.0 · scored 2026-11-28
+**Kin Score 5.6** — minimal · rubric 0.30.0 · scored 2026-11-28
 
 | Facet | Score |
 |---|---|
-| Discoverability | 48.2 |
+| Discoverability | 55.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 0.0 |
-| Access clarity | 10.5 |
+| Access clarity | 8.5 |
 
-**Agent readiness 6.0** — agent-aware
+**Agent readiness 3.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -121,7 +121,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | yes |
+| Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -132,8 +132,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 9.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 3.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/virus-alert-com/](https://apis.io/providers/virus-alert-com/).
 
